@@ -1,0 +1,136 @@
+
+/* ORDER SUCCESS PAGE */
+
+.order-success-container {
+  min-height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #f8f9fc;
+  box-sizing: border-box;
+}
+
+/* SUCCESS CARD */
+
+.success-card {
+  width: 100%;
+  max-width: 650px;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 18px;
+  text-align: center;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.07);
+  box-sizing: border-box;
+}
+
+/* SUCCESS ICON */
+
+.success-icon {
+  width: 75px;
+  height: 75px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0 auto 25px;
+  border-radius: 50%;
+  background: #dcfce7;
+  color: #16a34a;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+/* HEADING */
+
+.success-card h1 {
+  font-size: 28px;
+  color: #172033;
+  margin-bottom: 15px;
+}
+
+/* MESSAGE */
+
+.success-message {
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* ORDER DETAILS */
+
+.order-details {
+  text-align: left;
+  padding: 25px;
+  background: #f8f9fc;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 30px;
+}
+
+.order-details h2 {
+  font-size: 20px;
+  color: #172033;
+  margin-bottom: 20px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.order-details p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 14px 0;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.order-details strong {
+  color: #172033;
+}
+
+/* CONTINUE SHOPPING */
+
+.continue-shopping-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #713cff, #5125d9);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 9px;
+  font-size: 15px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.continue-shopping-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 7px 18px rgba(113, 60, 255, 0.25);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 600px) {
+  .success-card {
+    padding: 25px 18px;
+  }
+
+  .success-card h1 {
+    font-size: 23px;
+  }
+
+  .success-icon {
+    width: 65px;
+    height: 65px;
+    font-size: 35px;
+  }
+
+  .order-details {
+    padding: 18px;
+  }
+
+  .continue-shopping-btn {
+    width: 100%;
+    box-sizing: border-box;
+  }
+}

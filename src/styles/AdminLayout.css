@@ -1,0 +1,126 @@
+
+/* ADMIN LAYOUT */
+
+.admin-layout {
+    display: flex;
+    min-height: 100vh;
+    background: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+/* SIDEBAR */
+
+.admin-sidebar {
+    width: 250px;
+    min-width: 250px;
+    background: #172554;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 15px;
+    box-sizing: border-box;
+}
+
+.admin-logo {
+    text-align: center;
+    padding: 10px 0 30px;
+    border-bottom: 1px solid #334477;
+}
+
+.admin-logo h2 {
+    font-size: 27px;
+    margin-bottom: 6px;
+}
+
+.admin-logo span {
+    color: #bfdbfe;
+    font-size: 13px;
+}
+
+/* NAVIGATION */
+
+.admin-nav {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+.admin-nav a {
+    display: block;
+    padding: 14px;
+    color: #cbd5e1;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.admin-nav a:hover {
+    background: #1e40af;
+    color: white;
+}
+
+.admin-nav a.active {
+    background: #2563eb;
+    color: white;
+}
+
+/* LOGOUT */
+
+.admin-logout {
+    margin-top: auto;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #dc2626;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.admin-logout:hover {
+    background: #b91c1c;
+}
+
+/* MAIN CONTENT */
+
+.admin-main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .admin-layout {
+        flex-direction: column;
+    }
+
+    .admin-sidebar {
+        width: 100%;
+        min-width: 0;
+        padding: 15px;
+    }
+
+    .admin-logo {
+        padding: 5px 0 15px;
+    }
+
+    .admin-nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        margin-top: 15px;
+    }
+
+    .admin-nav a {
+        padding: 10px;
+        font-size: 12px;
+    }
+
+    .admin-logout {
+        margin-top: 15px;
+    }
+}

@@ -1,0 +1,357 @@
+
+/* ==============================
+   ADMIN DASHBOARD
+================================ */
+
+.admin-dashboard {
+    padding: 30px;
+    min-height: 100vh;
+    background: #f1f5f9;
+    font-family: Arial, sans-serif;
+}
+
+.admin-dashboard h1 {
+    font-size: 30px;
+    color: #1e293b;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.admin-dashboard > p {
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+/* ==============================
+   STATISTICS CARDS
+================================ */
+
+.admin-stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.stat-card {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #2563eb;
+    transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+.stat-card h3 {
+    color: #64748b;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.stat-card h2 {
+    color: #1e293b;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+/* Individual Card Colors */
+
+.stat-card:nth-child(1) {
+    border-left-color: #2563eb;
+}
+
+.stat-card:nth-child(2) {
+    border-left-color: #7c3aed;
+}
+
+.stat-card:nth-child(3) {
+    border-left-color: #0891b2;
+}
+
+/* Total Sales Amount */
+.stat-card:nth-child(4) {
+    border-left-color: #16a34a;
+}
+
+/* Order Status Cards */
+.stat-card:nth-child(5) {
+    border-left-color: #f59e0b;
+}
+
+.stat-card:nth-child(6) {
+    border-left-color: #0ea5e9;
+}
+
+.stat-card:nth-child(7) {
+    border-left-color: #16a34a;
+}
+
+.stat-card:nth-child(8) {
+    border-left-color: #dc2626;
+}
+
+/* ==============================
+   ERROR MESSAGE
+================================ */
+
+.error-message {
+    color: #dc2626 !important;
+    background: #fee2e2;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+/* ==============================
+   RECENT ORDERS
+================================ */
+
+.recent-orders {
+    width: 100%;
+    background: #ffffff;
+    margin-top: 35px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    overflow-x: auto;
+}
+
+.recent-orders h2 {
+    margin-bottom: 20px;
+    color: #1e293b;
+    font-size: 22px;
+}
+
+/* Recent Orders Header */
+
+.recent-orders-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* View All Button */
+
+.view-all-orders {
+    display: inline-block;
+    padding: 10px 18px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.view-all-orders:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+/* Table */
+
+.recent-orders table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+.recent-orders th {
+    background: #1e40af;
+    color: white;
+    padding: 15px;
+    text-align: left;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.recent-orders td {
+    padding: 15px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #334155;
+    white-space: nowrap;
+    font-size: 14px;
+}
+
+.recent-orders tbody tr {
+    transition: background 0.2s ease;
+}
+
+.recent-orders tbody tr:hover {
+    background: #eff6ff;
+}
+
+/* Recent Order Status */
+
+.pending-status {
+    display: inline-block;
+    background: #fef3c7;
+    color: #92400e;
+    padding: 7px 13px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1100px) {
+    .admin-stats {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .admin-dashboard {
+        padding: 20px;
+    }
+
+    .admin-stats {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .admin-dashboard {
+        padding: 15px;
+    }
+
+    .admin-dashboard h1 {
+        font-size: 24px;
+    }
+
+    .admin-stats {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .stat-card {
+        padding: 20px;
+    }
+
+    .recent-orders {
+        padding: 15px;
+    }
+
+    .recent-orders-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .view-all-orders {
+        width: fit-content;
+    }
+}
+
+
+/* Recent Orders Dynamic Status Colors */
+
+.pending-status.placed {
+    background: #fef3c7;
+    color: #92400e;
+}
+
+.pending-status.shipped {
+    background: #cfe2ff;
+    color: #084298;
+}
+
+.pending-status.delivered {
+    background: #d1e7dd;
+    color: #0f5132;
+}
+
+.pending-status.cancelled {
+    background: #f8d7da;
+    color: #842029;
+}
+
+.admin-actions {
+    margin: 20px 0;
+}
+
+.manage-products-btn {
+    display: inline-block;
+    padding: 12px 22px;
+    background: #2563eb;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.manage-products-btn:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+
+
+/* ==============================
+   ADMIN NAVIGATION BUTTONS
+================================ */
+
+.admin-actions {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.manage-products-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    min-width: 180px;
+    padding: 14px 22px;
+    background: linear-gradient(135deg, #2563eb, #1d4ed8);
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.15);
+    transition: all 0.3s ease;
+}
+
+.manage-products-btn:hover {
+    background: linear-gradient(135deg, #1d4ed8, #1e40af);
+    transform: translateY(-3px);
+    box-shadow: 0 7px 15px rgba(37, 99, 235, 0.25);
+}
+
+.manage-products-btn:active {
+    transform: scale(0.97);
+}
+
+.manage-products-btn:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 3px;
+}
+
+/* Responsive Navigation */
+
+@media (max-width: 550px) {
+    .admin-actions {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .manage-products-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
