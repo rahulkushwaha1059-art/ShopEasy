@@ -13,77 +13,118 @@ function OrderSuccess() {
     if (!order) {
         return (
             <div className="order-success-container">
-                <h2>No Order Found</h2>
-                <Link to="/">Go to Home</Link>
+                <div className="success-card no-order-card">
+                    <div className="no-order-icon">!</div>
+                    <h1>No Order Found</h1>
+                    <p>
+                        We couldn't find your order details.
+                        Please visit the home page to continue shopping.
+                    </p>
+                    <Link to="/" className="continue-shopping-btn">
+                        Go to Home
+                    </Link>
+                </div>
             </div>
         );
     }
 
     return (
         <div className="order-success-container">
-
             <div className="success-card">
 
-                <div className="success-icon">✓</div>
+                <div className="success-top">
+                    <div className="success-icon">
+                        <span>✓</span>
+                    </div>
 
-                <h1>Order Placed Successfully!</h1>
+                    <div className="success-badge">
+                        ORDER CONFIRMED
+                    </div>
 
-                <p className="success-message">
-                    Thank you for shopping with ShopEasy.
-                    Your order has been confirmed.
-                </p>
+                    <h1>Order Placed Successfully!</h1>
 
-                <div className="order-details">
-
-                    <h2>Order Details</h2>
-
-                    <p>
-                        <strong>Order ID:</strong> {order.id}
+                    <p className="success-message">
+                        Thank you for choosing ShopEasy!
+                        Your order has been placed successfully.
                     </p>
-
-                    <p>
-                        <strong>Customer:</strong> {order.name}
-                    </p>
-
-                    <p>
-                        <strong>Email:</strong> {order.email}
-                    </p>
-
-                    <p>
-                        <strong>Phone:</strong> {order.phone}
-                    </p>
-
-                    <p>
-                        <strong>Address:</strong> {order.address}
-                    </p>
-
-                    <p>
-                        <strong>Total Amount:</strong>{" "}
-                        {formatPrice(order.total)}
-                    </p>
-
-                    <p>
-                        <strong>Payment Method:</strong>{" "}
-                        {order.paymentMethod === "COD"
-                            ? "Cash on Delivery"
-                            : order.paymentMethod || "Not specified"}
-                    </p>
-
-                    <p>
-                        <strong>Order Status:</strong> Placed
-                    </p>
-
                 </div>
 
-                <Link
-                    to="/"
-                    className="continue-shopping-btn"
-                >
-                    Continue Shopping
-                </Link>
+                <div className="order-highlight">
+                    <div>
+                        <span className="detail-label">ORDER ID</span>
+                        <h2>#{order.id}</h2>
+                    </div>
+
+                    <div className="amount-highlight">
+                        <span className="detail-label">TOTAL AMOUNT</span>
+                        <h2>{formatPrice(order.total)}</h2>
+                    </div>
+                </div>
+
+                <div className="order-details">
+                    <div className="details-heading">
+                        <div className="details-heading-icon">📦</div>
+                        <div>
+                            <h2>Order Details</h2>
+                            <p>Your order information</p>
+                        </div>
+                    </div>
+
+                    <div className="details-grid">
+                        <div className="detail-item">
+                            <span className="detail-label">Customer Name</span>
+                            <strong>{order.name || "Not available"}</strong>
+                        </div>
+
+                        <div className="detail-item">
+                            <span className="detail-label">Email Address</span>
+                            <strong>{order.email || "Not available"}</strong>
+                        </div>
+
+                        <div className="detail-item">
+                            <span className="detail-label">Phone Number</span>
+                            <strong>{order.phone || "Not available"}</strong>
+                        </div>
+
+                        <div className="detail-item">
+                            <span className="detail-label">Payment Method</span>
+                            <strong>
+                                {order.paymentMethod === "COD"
+                                    ? "Cash on Delivery"
+                                    : order.paymentMethod || "Not specified"}
+                            </strong>
+                        </div>
+
+                        <div className="detail-item full-width">
+                            <span className="detail-label">Delivery Address</span>
+                            <strong>{order.address || "Not available"}</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div className="order-status">
+                    <div className="status-check">✓</div>
+                    <div>
+                        <strong>Order Status: Placed</strong>
+                        <p>Your order is confirmed and will be processed soon.</p>
+                    </div>
+                </div>
+
+                <div className="success-actions">
+                    <Link to="/" className="continue-shopping-btn">
+                        Continue Shopping <span>→</span>
+                    </Link>
+
+                    <Link to="/my-orders" className="my-orders-btn">
+                        View My Orders
+                    </Link>
+                </div>
+
+                <p className="success-footer">
+                    Thank you for shopping with <strong>ShopEasy</strong>!
+                </p>
 
             </div>
-
         </div>
     );
 }

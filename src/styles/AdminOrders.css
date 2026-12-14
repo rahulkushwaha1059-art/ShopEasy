@@ -385,3 +385,66 @@
     }
 
 }
+
+
+/* =================================
+   PREMIUM ADMIN ORDERS BACKGROUND
+================================= */
+
+.admin-orders-container {
+    min-height: 100vh;
+    padding: 30px;
+
+    background:
+        radial-gradient(
+            circle at 10% 10%,
+            rgba(196, 181, 253, 0.25),
+            transparent 35%
+        ),
+        radial-gradient(
+            circle at 90% 85%,
+            rgba(167, 139, 250, 0.16),
+            transparent 35%
+        ),
+        linear-gradient(
+            135deg,
+            #f5f3ff 0%,
+            #f8faff 50%,
+            #eef2ff 100%
+        );
+}
+
+/* Statistics Cards */
+.order-stat-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: 1px solid #e9e2ff;
+    box-shadow: 0 5px 20px rgba(91, 61, 150, 0.07);
+}
+
+/* Order Cards */
+.admin-order-card {
+    background: rgba(255, 255, 255, 0.97);
+    border: 1px solid #e9e2ff;
+    box-shadow: 0 5px 20px rgba(91, 61, 150, 0.06);
+}
+
+/* Card Hover */
+.admin-order-card:hover,
+.order-stat-card:hover {
+    border-color: #c4b5fd;
+    box-shadow: 0 10px 28px rgba(124, 58, 237, 0.12);
+}
+
+/* Mobile Background */
+@media (max-width: 600px) {
+    .admin-orders-container {
+        padding: 16px;
+        background:
+            linear-gradient(
+                160deg,
+                #f5f3ff,
+                #f8faff,
+                #eef2ff
+            );
+    }
+}
